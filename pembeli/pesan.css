@@ -1,0 +1,173 @@
+/* inquiry.css */
+
+/* ===== Reset & base ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f2f7;
+    color: #333;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Container utama ===== */
+.chat-container {
+    display: flex;
+    height: 90vh;
+    border: 1px solid #ccc;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Sidebar daftar pengguna ===== */
+.chat-sidebar {
+    width: 250px;
+    border-right: 1px solid #ccc;
+    padding: 10px;
+    background-color: #f5f5f5;
+    overflow-y: auto;
+}
+
+.chat-sidebar h3 {
+    margin-top: 0;
+    font-size: 18px;
+    text-align: center;
+    color: #333;
+}
+
+.chat-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.chat-sidebar li {
+    padding: 8px 10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    transition: background 0.2s;
+}
+
+.chat-sidebar li.active,
+.chat-sidebar li:hover {
+    background-color: #ddd;
+}
+
+.chat-sidebar a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+
+/* ===== Ruang chat ===== */
+.chat-room {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+}
+
+/* Header chat */
+.chat-header {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    background-color: #f0f0f0;
+}
+
+.chat-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Kotak pesan */
+.chat-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background-color: #fafafa;
+}
+
+/* Pesan individu */
+.chat-message {
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    max-width: 70%;
+    word-wrap: break-word;
+    position: relative;
+}
+
+.chat-message p {
+    margin: 0;
+}
+
+.chat-message .time {
+    font-size: 10px;
+    color: #666;
+    display: block;
+    margin-top: 2px;
+    text-align: right;
+}
+
+/* Pesan dari user sendiri */
+.from-me {
+    background-color: #d1ffd1;
+    align-self: flex-end;
+}
+
+/* Pesan dari lawan chat */
+.from-them {
+    background-color: #f0f0f0;
+    align-self: flex-start;
+}
+
+/* Input pesan */
+.chat-input {
+    display: flex;
+    padding: 5px;
+    border-top: 1px solid #ccc;
+    background-color: #f5f5f5;
+}
+
+.chat-input input[type="text"] {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.chat-input button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #28a745;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.chat-input button:hover {
+    background-color: #218838;
+}
+
+/* Pesan kosong */
+.chat-empty {
+    padding: 20px;
+    text-align: center;
+    color: #666;
+}
+
+/* Responsif kecil */
+@media(max-width:768px){
+    .chat-container { flex-direction: column; height: auto; }
+    .chat-sidebar { width: 100%; border-right: none; border-bottom: 1px solid #ccc; }
+}

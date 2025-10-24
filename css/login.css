@@ -1,0 +1,112 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.background-container {
+  background-image: url('https://d2xjmi1k71iy2m.cloudfront.net/dairyfarm/id/pageImages/page__en_us_15724034250.webp'); /* Ganti sesuai lokasi gambar */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-section {
+  background-color: rgba(254, 255, 253, 0.95);
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.form-section h2 {
+  margin-bottom: 30px;
+  font-size: 24px;
+  color: #111;
+}
+
+.form-section label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #444;
+}
+
+.form-section input[type="text"],
+.form-section input[type="email"],
+.form-section input[type="password"],
+.form-section input[type="number"],
+.form-section textarea,
+.form-section select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  margin-bottom: 15px;
+  background-color: #dce3dc;
+  box-sizing: border-box;
+}
+
+.form-section button {
+  width: 50%;
+  background-color: #8a9880;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form-section button:hover {
+  background-color: #5a6b56;
+}
+
+.form-section p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.form-section p a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.form-section p a:hover {
+  text-decoration: underline;
+}
+
+/* Error Message */
+.error {
+  background-color: #f8d7da;
+  color: #842029;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.password-container {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.password-container input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  top: 36px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}

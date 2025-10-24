@@ -1,0 +1,149 @@
+/* ===== Detail Properti ===== */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.detail-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Header properti */
+.properti-header {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.properti-header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #222;
+}
+
+.properti-header h3 {
+    color: #e63946;
+    margin: 5px 0;
+    font-size: 22px;
+}
+
+.properti-header p {
+    margin: 4px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+/* Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Grid info properti */
+.properti-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.properti-info div {
+    background: #f9fafc;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #e0e6ed;
+    font-size: 14px;
+}
+
+.properti-info b {
+    display: block;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+/* Deskripsi */
+.detail-container h3 {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #333;
+}
+
+/* Tombol Hubungi & Booking */
+.btn-group {
+    margin-top: 25px;
+}
+
+.btn-group a,
+.btn-group button {
+    display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 10px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #fff;
+}
+
+/* Tombol Hubungi Penjual */
+.btn-group a.inquiry-btn {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+}
+
+.btn-group a.inquiry-btn:hover {
+    background: linear-gradient(135deg, #0056b3, #003f82);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Tombol Booking */
+.btn-group a.booking-btn {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+}
+
+.btn-group a.booking-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Tombol WhatsApp */
+.btn-group a.wa-btn {
+    background: #25D366;
+}
+
+.btn-group a.wa-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .gallery { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+}

@@ -1,0 +1,299 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI',Tahoma, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+}
+
+/* Container utama */
+.container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #f0f3ef;
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-right: 1px solid #ccc;
+    border-radius: 8px;
+    gap: 20px;
+}
+
+/* Menu */
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.sidebar nav ul li a:hover,
+.sidebar nav ul li.active a {
+    background-color: #d4e6d4;
+    color: #2f6f3e;
+    font-weight: 600;
+}
+
+/* Messages / Notifikasi chat */
+.messages {
+    margin-top: auto;
+    text-align: center;
+    position: relative;
+}
+
+.messages a {
+    position: relative;
+    font-size: 50px;
+    color: #2f4032;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.messages a:hover {
+    color: #4CAF50;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px 6px;
+    border-radius: 50%;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+/* Stats box di tengah */
+.stats {
+  display: flex;
+  justify-content: center; /* tengah */
+  gap: 30px;
+  flex: 1; /* biar ambil ruang sisa */
+}
+
+/* Kartu statistik */
+.card {
+  background: white;
+  padding: 25px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  width: 200px;
+  height: 130px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #2f4032;
+}
+
+.card p {
+  font-size: 32px; /* angka lebih besar */
+  font-weight: bold;
+  color: #2c7a4b;
+}
+
+/* Tombol logout */
+.logout-btn {
+  background: #ff4d4f;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #d9363e;
+}
+
+/* Section */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-header h2 {
+  font-size: 20px;
+  color: #2f4032;
+}
+
+.btn-green {
+  background: #6da46d;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Property card */
+.property-card {
+  display: flex;
+  align-items: flex-start;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 15px;
+  position: relative;
+}
+
+.property-card img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 20px;
+}
+
+.property-info {
+  flex-grow: 1;
+}
+
+.property-info h3 {
+  font-size: 18px;
+  color: #2f4032;
+  margin-bottom: 5px;
+}
+
+.property-info p {
+  margin-bottom: 4px;
+  color: #444;
+}
+
+.price {
+  color: #2f4032;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Tombol kanan */
+.buttons {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+}
+
+.buttons button {
+  margin-left: 8px;
+  background: #e6e8ed;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.3s ease;
+}
+
+.buttons button:hover {
+  background: #d4d4d4;
+}
+/* ===== Profile Simple ===== */
+.profile {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    z-index: 100; /* biar di atas konten lain */
+}
+
+.profile .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;      /* bulat sempurna */
+    object-fit: cover;       /* supaya foto tidak terdistorsi */
+    border: 2px solid #ddd;  /* tipis, terlihat elegan */
+    transition: transform 0.2s ease;
+}
+
+.profile:hover .avatar {
+    transform: scale(1.05); /* sedikit efek hover */
+}
+
+/* Dropdown */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 50px; /* di bawah avatar */
+    right: 0;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    min-width: 150px;
+    overflow: hidden;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.dropdown a:hover {
+    background: #f3f4f6;
+}
+
+/* Toggle dropdown via class 'show' */
+.profile.show .dropdown {
+    display: block;
+}

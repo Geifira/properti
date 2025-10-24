@@ -1,0 +1,251 @@
+/* ===== Umum ===== */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+  color: #111827;
+}
+
+/* ===== Header Section ===== */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* biar posisinya mulai dari kiri */
+  gap: 40px; /* jarak antara teks kiri dan filter */
+  margin: 40px 0 25px;
+  padding: 0 40px; /* tambahkan padding kiri agar proporsional */
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-left img {
+  width: 55px;
+  height: 55px;
+}
+
+.header-text h1 {
+  font-size: 1.9em;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.header-text p {
+  font-size: 0.9em;
+  margin: 4px 0 0;
+  color: #6b7280;
+}
+
+/* ===== Search Bar (sejajar kanan) ===== */
+.search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  min-width: 400px;
+  max-width: 500px;
+  padding: 6px 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.search-bar .icon {
+  font-size: 1.1em;
+  color: #6b7280;
+  margin-right: 6px;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.95em;
+  padding: 8px;
+  background: transparent;
+}
+
+.search-bar select {
+  border: none;
+  border-left: 1px solid #d1d5db;
+  padding: 8px 12px;
+  font-size: 0.9em;
+  background: #f9fafb;
+  outline: none;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+.search-bar button {
+  background-color: #374151;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-left: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #111827;
+}
+
+/* ===== Responsif ===== */
+@media (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .search-bar {
+    width: 100%;
+    min-width: unset;
+  }
+}
+
+
+/* ===== Cards Grid ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 25px;
+  margin: 25px 40px 25px 25px;
+}
+
+.card {
+  width: 320px; /* Lebar card biar rapi di kanan */
+}
+
+/* ===== Card Style ===== */
+.card {
+  position: relative;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  padding: 20px 25px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* ===== Card Header ===== */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.card-header img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+.info {
+  flex: 1;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 1.1em;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.verified {
+  color: #3b82f6;
+  font-size: 0.9em;
+  margin-left: 5px;
+}
+
+.info p,
+.info small {
+  margin: 2px 0 0 0;
+  font-size: 0.85em;
+  color: #6b7280;
+}
+
+/* ===== Properti Section ===== */
+.card-body {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.properti {
+  display: flex;
+  gap: 30px;
+}
+
+.properti div {
+  text-align: left;
+}
+
+.properti div h2 {
+  margin: 0;
+  font-size: 1.4em;
+  font-weight: 700;
+  color: #111827;
+}
+
+.properti div p {
+  margin: 2px 0 0;
+  font-size: 0.85em;
+  color: #6b7280;
+}
+
+/* ===== WhatsApp Button ===== */
+.wa-button {
+  background-color: #25D366;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9em;
+  transition: background 0.3s;
+  white-space: nowrap;
+}
+
+.wa-button:hover {
+  background-color: #1ebe5d;
+}
+
+/* ===== Responsif ===== */
+@media (max-width: 768px) {
+  .cards {
+    margin: 15px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .card-body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .wa-button {
+    align-self: flex-end;
+  }
+}

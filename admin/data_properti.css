@@ -1,0 +1,141 @@
+/* ===============================
+   DATA PROPERTI (ADMIN PANEL)
+   =============================== */
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f3f8f3;
+  color: #333;
+  padding-left: 20px;
+  margin: 0;
+}
+
+/* ===== CONTENT WRAPPER ===== */
+.content {
+  margin-left: 0;
+  padding: 30px;
+  max-width: 1200px;
+  margin-right: auto;
+}
+
+.content h1 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+/* ===== TABLE STYLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: #1abc9c;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+/* ===== Kolom Judul Panjang ===== */
+td.judul-cell {
+  max-width: 250px;          /* batas lebar kolom */
+  white-space: nowrap;       /* cegah teks turun ke bawah */
+  overflow: hidden;          /* sembunyikan teks kelebihan */
+  text-overflow: ellipsis;   /* tampilkan "..." di ujung */
+  text-align: left;          /* biar rapi kiri */
+}
+
+/* ===== Baris dan Hover ===== */
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+  background-color: #f1fdf8;
+  transition: background 0.3s;
+}
+
+/* ===== BADGE STATUS ===== */
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.badge-tersedia {
+  background: #e8f8f2;
+  color: #27ae60;
+  border: 1px solid #27ae60;
+}
+
+.badge-terjual {
+  background: #fdecea;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+.badge-lain {
+  background: #ecf0f1;
+  color: #7f8c8d;
+  border: 1px solid #bdc3c7;
+}
+
+/* ===== BUTTONS ===== */
+a.btn-delete,
+a.btn-status {
+  display: inline-block;
+  padding: 6px 12px;
+  margin: 2px;
+  border-radius: 5px;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+a.btn-delete {
+  background: #e74c3c;
+  color: #fff;
+}
+a.btn-delete:hover {
+  background: #c0392b;
+}
+
+a.btn-status {
+  background: #1abc9c;
+  color: #fff;
+}
+a.btn-status:hover {
+  background: #16a085;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .content {
+    padding: 20px;
+  }
+  table {
+    font-size: 12px;
+  }
+  th, td {
+    padding: 8px;
+  }
+  td.judul-cell {
+    max-width: 150px;
+  }
+}
